@@ -82,3 +82,4 @@ Create the following APIs in your microCMS dashboard (or override endpoint IDs i
 
 ## Auto-Rebuild on Event Updates
 Connect your static host (**Cloudflare Pages**, **Vercel**, or **Netlify**) Build Hook URL to **microCMS -> API Settings -> Webhook** for the `news`/`events`, `music`, and `poster` APIs. Whenever you add or edit an ongoing event or creative in microCMS, the static site rebuilds automatically in seconds.
+# djPortfolio
