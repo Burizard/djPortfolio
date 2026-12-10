@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1130" width="800" height="1130">
+  <rect width="800" height="1130" fill="#090909"/>
+  <g stroke="#ffffff" stroke-opacity="0.7" stroke-width="2" fill="none">
+    <line x1="100" y1="300" x2="700" y2="830"/>
+    <line x1="700" y1="300" x2="100" y2="830"/>
+    <rect x="250" y="415" width="300" height="300"/>
+  </g>
+  <text x="72" y="130" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="700" font-size="48" letter-spacing="4">ACID TRANSMISSION</text>
+  <text x="72" y="180" fill="#ffffff" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="22" letter-spacing="5">CIRCUS OSAKA</text>
+  <text x="72" y="1020" fill="#ffffff" fill-opacity="0.8" font-family="ui-monospace, monospace" font-size="24" letter-spacing="4">2026.08.15 / 22:00</text>
+</svg>

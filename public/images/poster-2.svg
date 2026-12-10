@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1130" width="800" height="1130">
+  <rect width="800" height="1130" fill="#121212"/>
+  <rect x="160" y="240" width="480" height="620" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+  <text x="72" y="130" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="700" font-size="56" letter-spacing="6">MONOLITH 008</text>
+  <text x="72" y="180" fill="#ffffff" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="22" letter-spacing="5">VENT OMOTESANDO</text>
+  <text x="72" y="1020" fill="#ffffff" fill-opacity="0.8" font-family="ui-monospace, monospace" font-size="24" letter-spacing="4">2026.10.24 / ALL NIGHT</text>
+</svg>

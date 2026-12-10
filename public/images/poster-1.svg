@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1130" width="800" height="1130">
+  <rect width="800" height="1130" fill="#0d0d0d"/>
+  <rect x="40" y="40" width="720" height="1050" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2"/>
+  <text x="72" y="130" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="700" font-size="52" letter-spacing="4">SUBTERRANEAN</text>
+  <text x="72" y="180" fill="#ffffff" fill-opacity="0.6" font-family="ui-monospace, monospace" font-size="22" letter-spacing="6">VOL. 14 — WOMB TOKYO</text>
+  <circle cx="400" cy="600" r="240" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2"/>
+  <circle cx="400" cy="600" r="140" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+  <line x1="72" y1="960" x2="728" y2="960" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="72" y="1020" fill="#ffffff" fill-opacity="0.8" font-family="ui-monospace, monospace" font-size="24" letter-spacing="4">2026.12.19 / 23:00 — LATE</text>
+</svg>

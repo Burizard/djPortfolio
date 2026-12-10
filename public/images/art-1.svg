@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#0e0e0e"/>
+  <rect x="48" y="48" width="704" height="704" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+  <circle cx="400" cy="400" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+  <circle cx="400" cy="400" r="56" fill="#ffffff" fill-opacity="0.9"/>
+  <text x="72" y="106" fill="#ffffff" fill-opacity="0.65" font-family="ui-monospace, monospace" font-size="20" letter-spacing="4">01 / NIGHTFALL PROTOCOL</text>
+</svg>

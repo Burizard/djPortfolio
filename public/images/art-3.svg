@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#0b0b0b"/>
+  <polygon points="400,160 640,600 160,600" fill="none" stroke="#ffffff" stroke-opacity="0.8" stroke-width="2"/>
+  <line x1="80" y1="440" x2="720" y2="440" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="72" y="106" fill="#ffffff" fill-opacity="0.65" font-family="ui-monospace, monospace" font-size="20" letter-spacing="4">03 / STATIC HORIZON</text>
+</svg>
